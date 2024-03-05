@@ -34,4 +34,9 @@
 // pub mod lc_0199_binary_tree_right_side_view;
 // pub mod lc_1161_maximum_level_sum_of_a_binary_tree;
 // pub mod lc_0700_search_in_a_binary_search_tree;
-pub mod lc_0450_delete_node_in_a_bst;
+// pub mod lc_0450_delete_node_in_a_bst; // review this one
+// pub mod lc_0841_keys_and_rooms;
+// pub mod lc_0547_number_of_provinces;
+// pub mod lc_1466_reorder_routes_to_make_all_paths_leads_to_the_city_zero;
+// pub mod lc_0399_evaluate_division;
+mod lc_1926_nearest_exit_from_entrance_in_maze;
